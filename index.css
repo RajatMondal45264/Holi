@@ -1,0 +1,106 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+html,
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    background: linear-gradient(
+        45deg,
+        #ff0080,
+        #ff8c00,
+        #40e0d0,
+        #ff0080
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 9s ease infinite;
+}
+
+/* ===== ANIMATED BACKGROUND ===== */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== CANVAS ===== */
+#colorCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* ===== CENTER CONTENT ===== */
+.container {
+    position: relative;
+    z-index: 2;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+/* ===== TITLE ===== */
+.title {
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-shadow: 0 0 20px rgba(255,255,255,0.6);
+    animation: fadeUp 1.5s ease forwards;
+}
+
+/* ===== SUBTITLE ===== */
+.subtitle {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0;
+    animation: fadeUp 2s ease forwards;
+    animation-delay: 0.5s;
+}
+
+/* ===== BUTTON ===== */
+#colorBtn {
+    margin-top: 40px;
+    padding: 15px 35px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    background: white;
+    color: #ff0080;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+#colorBtn:hover {
+    transform: scale(1.1);
+    background: #ffe6f2;
+}
+
+/* ===== ENTRY ANIMATION ===== */
+@keyframes fadeUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
